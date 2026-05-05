@@ -1,0 +1,165 @@
+/* === General Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === Navbar === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #0b1220;
+  color: #d5d8d5;
+}
+
+.logo {
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #c20909;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f63803;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+nav ul li a:hover {
+  color: #b70606;
+}
+
+.login-btn {
+  background: #05f00c;
+  color: #0b1220 !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* === Hero Background Section === */
+.hero {
+  height: 90vh;
+  
+  /* --- Your Image Added --- */
+  background-image: url("https://img.freepik.com/free-photo/arrangement-black-friday-shopping-carts-with-copy-space_23-2148667047.jpg");
+  background-size: cover;        /* fit full screen */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;  /* no repeating */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+}
+
+.shop-btn {
+  background-color: #000;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.shop-btn:hover {
+  background-color: #edc6c6;
+}
+
+/* === Product Section === */
+.products {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f8f9fc;
+}
+
+.products h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  padding: 20px;
+  transition: 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  color: #0b1220;
+}
+
+.product-card p {
+  color: #ff6b6b;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+button {
+  background-color: #0b1220;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #ff6b6b;
+  color: #0b1220;
+}
+
+/* === Footer === */
+footer {
+  background-color: #0b1220;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
